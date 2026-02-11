@@ -1,0 +1,50 @@
+    <br><br><br><br>
+    <div class="containeralooma" id="contact">
+        <section class="boxalooma">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="template4 h2alooma" style="margin-left: 20px; font-size: larger; font-family: Verdana, Geneva, Tahoma, sans-serif;">Frequently Asked Questions</h2>
+                <h4 class="template4 palooma" style="font-size:large;">1. Do you provide disposal manifests for old mechanical parts?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">While typically required for commercial clients, we ensure all old motors and pumps from your clothes washer repair in #State are recycled responsibly according to local environmental guidelines. We can provide documentation upon request if you need proof of proper disposal.</p>
+                <h4 class="template4 palooma" style="font-size:large;">2. What is the difference between a drain interceptor and a pump trap?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">A pump trap is located inside your machine to catch coins and lint, while an interceptor is a larger plumbing feature. We clear both during a standard laundry repair in #State to prevent clogs that cause basement backups.</p>
+                <h4 class="template4 palooma" style="font-size:large;">3. How do you determine the cost to fix washing machine units?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">We provide a flat-rate diagnostic fee and then a detailed quote based on parts and labor. We believe in honest pricing for all washer fixer near me in #State requests, ensuring you know the total cost before any work begins.</p>
+                <h4 class="template4 palooma" style="font-size:large;">4. How quickly can you schedule a visit?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">We strive for same-day availability for most washer machine repair service requests to minimize your downtime in #State.</p>
+                <h4 class="template4 palooma" style="font-size:large;">5. What are the typical costs for a repair?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">We provide a flat-rate diagnostic fee and an upfront quote for parts and labor before any work begins on your appliance.</p>
+                <h4 class="template4 palooma" style="font-size:large;">6. How quickly can a technician get to my home in #State?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">We strive for same-day or next-day service, depending on current call volume, to ensure your downtime is minimal.</p>
+                <div class="callalooma mx-auto"><a href="tel:888-910-4766">Click Here To Call Us (888) 910-4766</a></div>
+            </div>
+        </div>
+        </section>
+    </div>
+    
+    <br><br><br><br>
+    <div class="containeralooma">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">#State Insights: Population,<br> Zip Codes, Influence, and Service Areas</h2>
+        <p>aloomaidcontentscity</p>
+        <p style="color:black;">Zip Codes in #State that we also serve: <i>aloomaidzip</i></p>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Cities Close To #State That We Also Serve</h2>
+        <div class="row">
+            aloomaidcitycloseto
+        </div>
+        <br><br>
+        aloomaidembeddedmap
+        </section>
+    </div>
